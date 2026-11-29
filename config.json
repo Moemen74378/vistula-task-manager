@@ -1,5 +1,5 @@
 {
-  "supabaseUrl": "YOUR_SECOND_SUPABASE_URL",
-  "supabasePublishableKey": "YOUR_SECOND_SUPABASE_PUBLISHABLE_KEY",
+  "supabaseUrl": "https://cyujontaivzdxzndrrqg.supabase.co",
+  "supabasePublishableKey": "sb_publishable_u-3612joxlOxXymlL_y-Nw_w-fM_ReH",
   "tableName": "tasks"
 }
